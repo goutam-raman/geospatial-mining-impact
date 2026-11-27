@@ -1,9 +1,11 @@
-# Geospatial Mining Environmental Impact Analysis
+# Geospatial Mining Environmental Impact Analysis (method demo)
 
-Spatial modelling of environmental impact zones around mine sites in the Central India ore belt, using distance-decay functions and field monitoring data.
+> **Note:** This is a **method demonstration with synthetic data**. Mine locations, areas and all monitoring-station values (PM10, manganese in water, noise, pH) are **randomly generated** in `mining_impact.py`; they are **not field measurements**. The topic is inspired by my M.Tech dissertation work on manganese mining in Central India, but no data from that fieldwork is used here.
+
+Spatial modelling of environmental impact zones around mine sites in the Central India ore belt, using distance-decay functions and synthetic monitoring data.
 
 **Author:** Goutam Raman · MSc Integrated Climate System Sciences, Universität Hamburg  
-**Fieldwork basis:** Chikla Manganese Mines, Bhandara District, Maharashtra (2022–2024)
+**Topic inspired by:** M.Tech dissertation on manganese and iron ore deposits in Central India (no field data used)
 
 ---
 
@@ -11,11 +13,11 @@ Spatial modelling of environmental impact zones around mine sites in the Central
 
 - Models dust (PM10), water contamination (Mn leaching), and noise impact zones around 6 mine sites
 - Uses Gaussian distance-decay functions scaled by mine area and activity status
-- Overlays field monitoring station data (PM10, water Mn, noise dB, pH)
+- Overlays synthetic monitoring station data (PM10, water Mn, noise dB, pH)
 - Classifies the study area by impact severity (critical / high / moderate / low)
 - Generates a 4-panel dark-theme geospatial map
 
-## Study area — Central India ore belt
+## Example study area (illustrative values)
 
 | Mine site | Type | Area (ha) | Status |
 |-----------|------|-----------|--------|
@@ -26,7 +28,7 @@ Spatial modelling of environmental impact zones around mine sites in the Central
 | Tirodi | Manganese | 95 | Active |
 | Ramrama | Manganese | 60 | **Inactive** |
 
-## Key findings
+## Example output (synthetic data, illustrative only)
 
 - Average PM10 at monitoring stations: **189 µg/m³** (WHO 24h limit: 50 µg/m³)
 - Maximum Mn in water: **790 ppb** (WHO drinking water limit: 50 ppb)
